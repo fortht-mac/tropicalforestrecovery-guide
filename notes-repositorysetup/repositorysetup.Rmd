@@ -1,0 +1,20 @@
+---
+title: "repositorysetup"
+output: html_document
+---
+
+### Creating the repository
+
+- Created in GitHub in an online browser
+- Included README
+
+### **Branching the repository in a version-controlled RStudio project
+
+- RStudio --> File --> New Project --> Version Control --> Git
+  - Copy/Pasted the [repository link](https://github.com/fortht-mac/tropicalforestrecovery-guide) from the browser GitHub Page
+  
+### Making edits
+
+- Editing only in RStudio
+- Creating new files/folders, editing files, etc.
+- Commit changes, document the changes as the commit message, push changes to main branch.
