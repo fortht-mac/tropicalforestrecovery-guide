@@ -73,37 +73,25 @@ visualization.
 
 ### Repository Structure
 
-**tropicalforestrecovery-guide/**
-
+``` bash
+tropicalforestrecovery-guide
 ├── .gitignore
-
 ├── .Rhistory
-
 ├── documentation
-
 ├── scripts
-
-  └── about.Rmd
-
-  └── accesslinks.Rmd
-
-├──
-
-  └── 01-gee_acquire_biomass.txt
-
-  └── 02-gee_acquire_height.txt
-
-  └── 03-colab_process_results.txt
-
+|   └── about.Rmd
+|   └── accesslinks.Rmd 
+|   └── rawscripts
+|       └── 01-gee_acquire_biomass.txt
+|       └── 02-gee_acquire_height.txt
+|       └── 03-colab_process_results.txt
 ├── x-notes
-
+|   └── notes-repositorysetup.Rmd
 ├── README.md
-
 ├── README.Rmd
-
-├──
-
-├──
+  ├──
+   ├── 
+```
 
 ### How to Start/Follow
 

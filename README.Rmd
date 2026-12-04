@@ -59,39 +59,26 @@ This repository provides all the resources needed to replicate the study's metho
 
 ### Repository Structure
 
-**tropicalforestrecovery-guide/**
-
+```bash
+tropicalforestrecovery-guide
 ├── .gitignore
-
 ├── .Rhistory
-
 ├── documentation
-
 ├── scripts
-
 |   └── about.Rmd
-
 |   └── accesslinks.Rmd 
-
-├──
-
-|   └── 01-gee_acquire_biomass.txt
-
-|   └── 02-gee_acquire_height.txt
-
-|   └── 03-colab_process_results.txt
-
+|   └── rawscripts
+|       └── 01-gee_acquire_biomass.txt
+|       └── 02-gee_acquire_height.txt
+|       └── 03-colab_process_results.txt
 ├── x-notes
-
+|   └── notes-repositorysetup.Rmd
 ├── README.md
-
 ├── README.Rmd
-
   ├──
-  
    ├── 
 
-
+```
 
 ### How to Start/Follow
 
